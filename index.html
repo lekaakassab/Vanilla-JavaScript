@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JavaScript</title>
+</head>
+<body>
+    <script>
+        let age = 27;
+        if(age >= 18) {
+            console.log('you are old enough to vote')
+        }else{
+            console.log('you can not vote')
+        };
+    </script>
+    <script>
+        const namE = prompt("what is your name?");
+        if(namE==="John"){
+            console.log("Hello, John!")
+        }else{
+            console.log("You are not John.");
+        }
+    </script>
+    <script>
+         let nAme = prompt("What is your name?");
+        if(nAme === 'John'){
+            console.log( "Hello, John!")
+        
+        }else{
+            console.log("You are not John.")
+        };
+    </script>
+    <script>
+        function add( a,b ){
+            return a+b;
+        }
+        let sum = add(77+99);
+        console.log(sum);
+        
+    </script>
+    <script>
+        let fruits =['appel' , 'banana' , 'kiwi'];
+        for (let i=0; i<fruits.length;i++ ) {
+        console.log(fruits(i));
+    }
+
+    </script>
+     <script>
+        const words =['i' , 'want' , 'to','sleep'];
+        let sentence =""
+        for (let i=0; i<words.length;i++ ){
+          sentence = sentence + words[i] + " ";
+        console.log(sentence);
+    }
+
+    </script>
+    <script>
+        const book ={
+            title:"the cat`s baby",
+             author:"mewo mewo",
+             year:1888,
+        };
+        console.log(book.title);
+        console.log(book.author);
+        console.log(book.year);
+    </script>
+    <script>
+        const car = {
+              make: "Nissan",
+              model: "X-Terra",
+              year: 2025-2026 ,
+        
+          start: function() {
+    console.log("turn on the car.");
+          }
+  };
+    </script>
+    <script>
+        const name = window.prompt ("What is your name?");
+        window.alert("hello" + name +"!");
+    </script>
+    
+        <div id="myId">HOI</div>
+        <button onclick="changeTexet()">Click me</button>
+        <script>
+            function changeTexet() {
+         document.getElementById("myId").textContent ="HI";}
+    </script>
+</body>
+</html>
